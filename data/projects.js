@@ -27,16 +27,10 @@ const projects = [
     type: "Videojuego",
     year: 2026,
     description: "Videojuego interactivo de laberinto y memoria",
-    tech: ["HTML"],
+    tech: ["HTML", "JavaScript", "CSS"],
     url: "https://aldanastudio.github.io/blink/",
     image: "img/blink.jpg",
     color: "#3e8bcf"
   }
-<<<<<<< HEAD
 
 ];
-=======
-  // Cuando tengas permiso de Karma (o quieras agregar otro sitio),
-  // copia un bloque completo, ponle coma al anterior y cambia los datos.
-];
->>>>>>> 2e3c942870ae97af46fa0887e316c2f5c233d2e4
