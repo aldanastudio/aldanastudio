@@ -32,5 +32,11 @@ const projects = [
     image: "img/blink.jpg",
     color: "#3e8bcf"
   }
+<<<<<<< HEAD
 
 ];
+=======
+  // Cuando tengas permiso de Karma (o quieras agregar otro sitio),
+  // copia un bloque completo, ponle coma al anterior y cambia los datos.
+];
+>>>>>>> 2e3c942870ae97af46fa0887e316c2f5c233d2e4
