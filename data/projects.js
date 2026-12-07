@@ -7,7 +7,7 @@ const projects = [
     description: "Sitio de una cafetería ficticia, diseñado como concepto: menú, ambiente y contacto.",
     tech: ["HTML", "CSS"],
     url: "https://aldanastudio.github.io/riise-website/index.html#banner",                     // pega aquí el link de Riise
-    image: "img/riise.png",
+    image: "img/riise.jpg",
     color: "#7666f1"
   },
   {
@@ -18,7 +18,7 @@ const projects = [
     description: "Medio digital de noticias e historias reales sobre ciencia, tecnología, medio ambiente, animales y comunidades.",
     tech: ["JavaScript", "CSS", "HTML"],
     url: "https://aldanastudio.github.io/good-news/",
-    image: "img/good-news.png",
+    image: "img/good-news.jpg",
     color: "#3ecfb2"
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     description: "Videojuego interactivo de laberinto y memoria",
     tech: ["HTML"],
     url: "https://aldanastudio.github.io/blink/",
-    image: "img/blink.png",
+    image: "img/blink.jpg",
     color: "#3e8bcf"
   }
   // Cuando tengas permiso de Karma (o quieras agregar otro sitio),
